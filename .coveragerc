@@ -1,0 +1,11 @@
+[run]
+omit =
+    chat.py
+    data.py
+    kba.py
+    main.py
+    prompts.py
+    streamlit_meal_planner.py
+    wellness.py
+    tests/*
+
